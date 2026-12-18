@@ -1,0 +1,2 @@
+# Eldenvale Android v0.2
+Reconstructed prototype based on the original Windows game's documented mechanics. Embedded spell artwork, updated terrain height, surface shading, tree density, and fallback sky. Device performance and story progression remain unverified. Build with Gradle 8.9, JDK 17, Android SDK 35: `gradle assembleDebug` from this directory. New world generation differs from v0.1; start a new game.
